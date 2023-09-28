@@ -6,5 +6,5 @@
 - [ ] header links for twitter and gaspumpr side projects
 - [ ] touch up post formattings
 - [x] DNS swap
-- [ ] mastodon verified links
+- [x] mastodon verified links
 

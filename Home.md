@@ -9,4 +9,5 @@
 - [x] mastodon verified links
 - [ ] favicon(s)
 - [ ] dark mode
+- [ ] Home page, limited posts, archived posts page
 

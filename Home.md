@@ -10,4 +10,5 @@
 - [ ] favicon(s)
 - [ ] dark mode
 - [ ] Home page, limited posts, archived posts page
+- [ ] Fix dates showing wrong timezone?
 

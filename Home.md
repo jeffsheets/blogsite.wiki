@@ -7,4 +7,6 @@
 - [ ] touch up post formattings
 - [x] DNS swap
 - [x] mastodon verified links
+- [ ] favicon(s)
+- [ ] dark mode
 

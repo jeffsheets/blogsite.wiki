@@ -3,8 +3,8 @@
 
 - [ ] tags/labels landing pages
 - [x] twitter.sheetsj.com landing page
-- [ ] header links for twitter and gaspumpr side projects
-- [ ] header image on twitter.sheetsj.com page
+- [x] header links for twitter and gaspumpr side projects
+- [x] header image on twitter.sheetsj.com page
 - [ ] touch up post formattings
 - [x] DNS swap
 - [x] mastodon verified links

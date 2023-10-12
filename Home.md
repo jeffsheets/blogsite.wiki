@@ -9,6 +9,7 @@
 - [x] mastodon verified links
 - [ ] favicon(s)
 - [ ] dark mode
-- [ ] Home page, limited posts, archived posts page
+- [ ] Home page
+- [x] paginated blog posts
 - [x] Fix dates showing wrong timezone?
 

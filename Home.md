@@ -13,4 +13,5 @@
 - [ ] Home page
 - [x] paginated blog posts
 - [x] Fix dates showing wrong timezone?
+- [x] Fix images in RSS feed
 

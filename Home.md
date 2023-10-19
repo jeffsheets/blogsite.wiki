@@ -1,7 +1,7 @@
 
 ## TODO:
 
-- [ ] tags/labels landing pages
+- [x] tags/labels landing pages
 - [x] twitter.sheetsj.com landing page
 - [x] header links for twitter and gaspumpr side projects
 - [x] header image on twitter.sheetsj.com page

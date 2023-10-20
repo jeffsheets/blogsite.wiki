@@ -10,7 +10,7 @@
 - [x] mastodon verified links
 - [ ] favicon(s)
 - [ ] dark mode
-- [ ] Home page
+- [x] Home page
 - [x] paginated blog posts
 - [x] Fix dates showing wrong timezone?
 - [x] Fix images in RSS feed

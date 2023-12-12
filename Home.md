@@ -15,11 +15,8 @@
 - [ ] touch up post formattings
 - [ ] favicon(s)
 - [ ] dark mode
-- [ ] find additional per-page server-side analytics
+- [x] find additional per-page server-side analytics (decided on umami)
 - [ ] Markdown image link instead of nunjucks code
 - [ ] internal links of markdown pages
 - [x] umami analytics only on prod site, not when local `nom start` testing
-
-## Local TODO:
-
-- [ ] Markdown word wrapping while composing in IntelliJ or VSCode
+- [x] Markdown word wrapping while composing in IntelliJ or VSCode

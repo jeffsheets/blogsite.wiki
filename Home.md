@@ -18,7 +18,7 @@
 - [ ] find additional per-page server-side analytics
 - [ ] Markdown image link instead of nunjucks code
 - [ ] internal links of markdown pages
-- [ ] umami analytics only on prod site, not when local `nom start` testing
+- [x] umami analytics only on prod site, not when local `nom start` testing
 
 ## Local TODO:
 

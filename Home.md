@@ -20,3 +20,4 @@
 - [ ] internal links of markdown pages
 - [x] umami analytics only on prod site, not when local `nom start` testing
 - [x] Markdown word wrapping while composing in IntelliJ or VSCode
+- [x] Webmentions
